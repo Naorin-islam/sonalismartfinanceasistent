@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonali Bank PLC - Foreign Remittance Exchange Houses</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #1a1a2e;
+            line-height: 1.6;
+        }
+
+        .header {
+            background-color: #1a237e;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+
+        .header h2 {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #c5cae9;
+        }
+
+        .header h3 {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #9fa8da;
+            margin-top: 5px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .filter-section {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .filter-section h3 {
+            margin-bottom: 15px;
+            color: #1a237e;
+            font-size: 1.1rem;
+        }
+
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .filter-btn {
+            padding: 8px 18px;
+            border: 2px solid #1a237e;
+            background: white;
+            color: #1a237e;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover {
+            background: #1a237e;
+            color: white;
+        }
+
+        .filter-btn.active {
+            background: #1a237e;
+            color: white;
+        }
+
+        .filter-btn.all {
+            border-color: #e65100;
+            color: #e65100;
+        }
+
+        .filter-btn.all:hover, .filter-btn.all.active {
+            background: #e65100;
+            color: white;
+        }
+
+        .search-box {
+            margin-top: 15px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 12px 18px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .search-box input:focus {
+            border-color: #1a237e;
+        }
+
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-left: 4px solid #1a237e;
+        }
+
+        .stat-card.highlight {
+            border-left-color: #e65100;
+        }
+
+        .stat-card .number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1a237e;
+        }
+
+        .stat-card.highlight .number {
+            color: #e65100;
+        }
+
+        .stat-card .label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .country-section {
+            background: white;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+
+        .country-section.hidden {
+            display: none;
+        }
+
+        .country-header {
+            background-color: #1a237e;
+            color: white;
+            padding: 15px 25px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .country-header .count {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+        }
+
+        .country-header .toggle-icon {
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+
+        .country-section.collapsed .toggle-icon {
+            transform: rotate(-90deg);
+        }
+
+        .country-section.collapsed .exchange-list {
+            display: none;
+        }
+
+        .exchange-list {
+            padding: 0;
+        }
+
+        .exchange-item {
+            display: flex;
+            align-items: center;
+            padding: 14px 25px;
+            border-bottom: 1px solid #f0f0f0;
+            transition: background 0.2s;
+        }
+
+        .exchange-item:last-child {
+            border-bottom: none;
+        }
+
+        .exchange-item:hover {
+            background-color: #f8f9ff;
+        }
+
+        .exchange-number {
+            background: #e8eaf6;
+            color: #1a237e;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+            margin-right: 18px;
+        }
+
+        .exchange-name {
+            font-size: 1rem;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 50px 20px;
+            color: #888;
+            font-size: 1.1rem;
+            display: none;
+        }
+
+        .no-results.visible {
+            display: block;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .footer strong {
+            color: #1a237e;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.4rem;
+            }
+            .header h2 {
+                font-size: 1rem;
+            }
+            .filter-buttons {
+                gap: 6px;
+            }
+            .filter-btn {
+                padding: 6px 12px;
+                font-size: 0.8rem;
+            }
+            .exchange-item {
+                padding: 12px 15px;
+            }
+            .exchange-number {
+                width: 30px;
+                height: 30px;
+                font-size: 0.75rem;
+                margin-right: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Sonali Bank Exchange Houses Listed</h1>
+    </div>
+
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-card">
+                <div class="number">83</div>
+                <div class="label">Exchange Houses Listed</div>
+            </div>
+            <div class="stat-card highlight">
+                <div class="number">754</div>
+                <div class="label">Total Foreign Correspondents<br>(HO/Branch/Subsidiary)</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">564</div>
+                <div class="label">Total RMA with<br>HO/Branch/Subsidiary</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">48</div>
+                <div class="label">Total RMA with<br>Local Correspondent</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">47</div>
+                <div class="label">Total RMA with<br>Local Bank</div>
+            </div>
+            <div class="stat-card highlight">
+                <div class="number">94</div>
+                <div class="label">Total Correspondent<br>Countries</div>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <h3>Filter by Country</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn all active" data-country="all">All Countries</button>
+                <button class="filter-btn" data-country="Bahrain">Bahrain</button>
+                <button class="filter-btn" data-country="KSA">KSA</button>
+                <button class="filter-btn" data-country="Kuwait">Kuwait</button>
+                <button class="filter-btn" data-country="Malaysia">Malaysia</button>
+                <button class="filter-btn" data-country="Oman">Oman</button>
+                <button class="filter-btn" data-country="Qatar">Qatar</button>
+                <button class="filter-btn" data-country="Singapore">Singapore</button>
+                <button class="filter-btn" data-country="UK">UK</button>
+                <button class="filter-btn" data-country="UAE">UAE</button>
+                <button class="filter-btn" data-country="USA">USA</button>
+                <button class="filter-btn" data-country="South Africa">South Africa</button>
+                <button class="filter-btn" data-country="Italy">Italy</button>
+                <button class="filter-btn" data-country="Australia">Australia</button>
+                <button class="filter-btn" data-country="Canada">Canada</button>
+                <button class="filter-btn" data-country="Japan">Japan</button>
+                <button class="filter-btn" data-country="Bangladesh">Bangladesh</button>
+                <button class="filter-btn" data-country="Global">Global</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search exchange house name...">
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">No exchange houses found matching your criteria.</div>
+
+        <!-- Bahrain -->
+        <div class="country-section" data-country="Bahrain">
+            <div class="country-header">
+                <span>Bahrain</span>
+                <span class="count">4 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">1</div><div class="exchange-name">Bahrain Financing Company BSC (Ez Remit)</div></div>
+                <div class="exchange-item"><div class="exchange-number">2</div><div class="exchange-name">Nonoo Exchange Co.W.L.L</div></div>
+                <div class="exchange-item"><div class="exchange-number">3</div><div class="exchange-name">Zenj Exchange Co., W.L.L</div></div>
+                <div class="exchange-item"><div class="exchange-number">4</div><div class="exchange-name">National Finance and Exchange Co,W.L.L</div></div>
+            </div>
+        </div>
+
+        <!-- KSA -->
+        <div class="country-section" data-country="KSA">
+            <div class="country-header">
+                <span>KSA (Kingdom of Saudi Arabia)</span>
+                <span class="count">6 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">5</div><div class="exchange-name">Al Rajhi Bank</div></div>
+                <div class="exchange-item"><div class="exchange-number">6</div><div class="exchange-name">Arab National Bank</div></div>
+                <div class="exchange-item"><div class="exchange-number">7</div><div class="exchange-name">Bank Al Bilad</div></div>
+                <div class="exchange-item"><div class="exchange-number">8</div><div class="exchange-name">Alinma Bank</div></div>
+                <div class="exchange-item"><div class="exchange-number">9</div><div class="exchange-name">National Commercial Bank</div></div>
+                <div class="exchange-item"><div class="exchange-number">10</div><div class="exchange-name">Alomary K.S.A</div></div>
+            </div>
+        </div>
+
+        <!-- Kuwait -->
+        <div class="country-section" data-country="Kuwait">
+            <div class="country-header">
+                <span>Kuwait</span>
+                <span class="count">13 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">11</div><div class="exchange-name">Al Mulla International Exchange Co K.S.C.C</div></div>
+                <div class="exchange-item"><div class="exchange-number">12</div><div class="exchange-name">Al-Muzaini Exchange Co.K.S.C.C</div></div>
+                <div class="exchange-item"><div class="exchange-number">13</div><div class="exchange-name">Bahrain Exchange Company W.L.L</div></div>
+                <div class="exchange-item"><div class="exchange-number">14</div><div class="exchange-name">City Internatiol Exchange Company,W.L.L.</div></div>
+                <div class="exchange-item"><div class="exchange-number">15</div><div class="exchange-name">Dollarco Exchange Co. Ltd</div></div>
+                <div class="exchange-item"><div class="exchange-number">16</div><div class="exchange-name">Kuwait Bahrain Intemational Exchange Co. (KSC)</div></div>
+                <div class="exchange-item"><div class="exchange-number">17</div><div class="exchange-name">Oman Exchange Co, Ltd</div></div>
+                <div class="exchange-item"><div class="exchange-number">18</div><div class="exchange-name">UAE Exchange Centre WLL</div></div>
+                <div class="exchange-item"><div class="exchange-number">19</div><div class="exchange-name">Aman Exchange Company WLL</div></div>
+                <div class="exchange-item"><div class="exchange-number">20</div><div class="exchange-name">U J Exchange Co WLL</div></div>
+                <div class="exchange-item"><div class="exchange-number">21</div><div class="exchange-name">Lulu Exchange Company WLL</div></div>
+                <div class="exchange-item"><div class="exchange-number">22</div><div class="exchange-name">ARY Exchange Company</div></div>
+                <div class="exchange-item"><div class="exchange-number">23</div><div class="exchange-name">National Exchange Company (NEC) W.L.L.</div></div>
+            </div>
+        </div>
+
+        <!-- Malaysia -->
+        <div class="country-section" data-country="Malaysia">
+            <div class="country-header">
+                <span>Malaysia</span>
+                <span class="count">7 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">24</div><div class="exchange-name">NBL Money Transfer SDN. BHD</div></div>
+                <div class="exchange-item"><div class="exchange-number">25</div><div class="exchange-name">CBL Money Transfer SDN. BHD</div></div>
+                <div class="exchange-item"><div class="exchange-number">26</div><div class="exchange-name">Merchantrade Asia SDN, BHD</div></div>
+                <div class="exchange-item"><div class="exchange-number">27</div><div class="exchange-name">Agrani Remittance House Sdn Bhd</div></div>
+                <div class="exchange-item"><div class="exchange-number">28</div><div class="exchange-name">Placid Express SDN, BHD</div></div>
+                <div class="exchange-item"><div class="exchange-number">29</div><div class="exchange-name">Tranglo SND, BHD</div></div>
+                <div class="exchange-item"><div class="exchange-number">30</div><div class="exchange-name">IME SDN, BHD</div></div>
+            </div>
+        </div>
+
+        <!-- Oman -->
+        <div class="country-section" data-country="Oman">
+            <div class="country-header">
+                <span>Oman</span>
+                <span class="count">10 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">31</div><div class="exchange-name">Gulf Overseas Exchange</div></div>
+                <div class="exchange-item"><div class="exchange-number">32</div><div class="exchange-name">National Bank Oman</div></div>
+                <div class="exchange-item"><div class="exchange-number">33</div><div class="exchange-name">Oman International Exchange L.L.C</div></div>
+                <div class="exchange-item"><div class="exchange-number">34</div><div class="exchange-name">Unimoni Exchange./Oman &amp;UAE Exchange</div></div>
+                <div class="exchange-item"><div class="exchange-number">35</div><div class="exchange-name">Modern Exchange Co.L.L.C</div></div>
+                <div class="exchange-item"><div class="exchange-number">36</div><div class="exchange-name">Bank Muscat S.A.O.G</div></div>
+                <div class="exchange-item"><div class="exchange-number">37</div><div class="exchange-name">Mustafa Sultan Exchange Co.LLC</div></div>
+                <div class="exchange-item"><div class="exchange-number">38</div><div class="exchange-name">Hamdan Exchange Co.</div></div>
+                <div class="exchange-item"><div class="exchange-number">39</div><div class="exchange-name">Purshottam Kanji Exchange Co.L.L.C.</div></div>
+                <div class="exchange-item"><div class="exchange-number">40</div><div class="exchange-name">Global Money Exchange Company LLC</div></div>
+            </div>
+        </div>
+
+        <!-- Qatar -->
+        <div class="country-section" data-country="Qatar">
+            <div class="country-header">
+                <span>Qatar</span>
+                <span class="count">3 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">41</div><div class="exchange-name">Eastern Exchange Establishment</div></div>
+                <div class="exchange-item"><div class="exchange-number">42</div><div class="exchange-name">Arabian Exchange Company WLL</div></div>
+                <div class="exchange-item"><div class="exchange-number">43</div><div class="exchange-name">Trust Exchange Company W.L.L</div></div>
+            </div>
+        </div>
+
+        <!-- Singapore -->
+        <div class="country-section" data-country="Singapore">
+            <div class="country-header">
+                <span>Singapore</span>
+                <span class="count">7 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">44</div><div class="exchange-name">NBL Money Transfer PTE Ltd</div></div>
+                <div class="exchange-item"><div class="exchange-number">45</div><div class="exchange-name">Prime Exchange Co, Pte. Ltd.</div></div>
+                <div class="exchange-item"><div class="exchange-number">46</div><div class="exchange-name">Agrani Exchange House Private Limited</div></div>
+                <div class="exchange-item"><div class="exchange-number">47</div><div class="exchange-name">PayPal Pte. Ltd</div></div>
+                <div class="exchange-item"><div class="exchange-number">48</div><div class="exchange-name">Indian Bank</div></div>
+                <div class="exchange-item"><div class="exchange-number">49</div><div class="exchange-name">Tranglo PTE. Ltd</div></div>
+                <div class="exchange-item"><div class="exchange-number">50</div><div class="exchange-name">Wandr Pte Ltd (brand name Pay2Home)</div></div>
+            </div>
+        </div>
+
+        <!-- UK -->
+        <div class="country-section" data-country="UK">
+            <div class="country-header">
+                <span>UK</span>
+                <span class="count">9 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">51</div><div class="exchange-name">BRAC Saajan Exchange Ltd</div></div>
+                <div class="exchange-item"><div class="exchange-number">52</div><div class="exchange-name">NEC Money Transfer Limited</div></div>
+                <div class="exchange-item"><div class="exchange-number">53</div><div class="exchange-name">GCC Exchange UK Limited</div></div>
+                <div class="exchange-item"><div class="exchange-number">54</div><div class="exchange-name">Taptap Send UK Limited</div></div>
+                <div class="exchange-item"><div class="exchange-number">55</div><div class="exchange-name">Skrill Limited</div></div>
+                <div class="exchange-item"><div class="exchange-number">56</div><div class="exchange-name">SHIFT Financial Services Ltd</div></div>
+                <div class="exchange-item"><div class="exchange-number">57</div><div class="exchange-name">iFast Global Bank (BFC Bank UK Limited)</div></div>
+                <div class="exchange-item"><div class="exchange-number">58</div><div class="exchange-name">Sonali Pay UK Limited</div></div>
+                <div class="exchange-item"><div class="exchange-number">59</div><div class="exchange-name">Aftab Currency Exchange Limited (ACE)</div></div>
+            </div>
+        </div>
+
+        <!-- UAE -->
+        <div class="country-section" data-country="UAE">
+            <div class="country-header">
+                <span>UAE</span>
+                <span class="count">10 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">60</div><div class="exchange-name">Al Ansari Exchange</div></div>
+                <div class="exchange-item"><div class="exchange-number">61</div><div class="exchange-name">Index Exchange LLC (Habib Exchange Company LLC)</div></div>
+                <div class="exchange-item"><div class="exchange-number">62</div><div class="exchange-name">Mashreq Bank</div></div>
+                <div class="exchange-item"><div class="exchange-number">63</div><div class="exchange-name">Al Rostamani International Exchange</div></div>
+                <div class="exchange-item"><div class="exchange-number">64</div><div class="exchange-name">UAE Exchange Center LLC (Xpress Money)</div></div>
+                <div class="exchange-item"><div class="exchange-number">65</div><div class="exchange-name">Instant Cash FZE</div></div>
+                <div class="exchange-item"><div class="exchange-number">66</div><div class="exchange-name">Redha Al-Ansari Exchange Establishment</div></div>
+                <div class="exchange-item"><div class="exchange-number">67</div><div class="exchange-name">Lari Exchange Establishment</div></div>
+                <div class="exchange-item"><div class="exchange-number">68</div><div class="exchange-name">Al Ghurair Exchange L.L.P</div></div>
+                <div class="exchange-item"><div class="exchange-number">69</div><div class="exchange-name">Lulu International Exchange L.L.C.</div></div>
+            </div>
+        </div>
+
+        <!-- USA -->
+        <div class="country-section" data-country="USA">
+            <div class="country-header">
+                <span>USA</span>
+                <span class="count">2 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">70</div><div class="exchange-name">Sonali Exchange Co. Inc.</div></div>
+                <div class="exchange-item"><div class="exchange-number">71</div><div class="exchange-name">Prabhu Group Inc, D/B/A (Prabhu Money Transfer)</div></div>
+            </div>
+        </div>
+
+        <!-- South Africa -->
+        <div class="country-section" data-country="South Africa">
+            <div class="country-header">
+                <span>South Africa</span>
+                <span class="count">1 Exchange House</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">72</div><div class="exchange-name">Hello Paisa (Pty) Ltd</div></div>
+            </div>
+        </div>
+
+        <!-- Italy -->
+        <div class="country-section" data-country="Italy">
+            <div class="country-header">
+                <span>Italy</span>
+                <span class="count">2 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">73</div><div class="exchange-name">First Security Islami Exchange Italy s.r.l.</div></div>
+                <div class="exchange-item"><div class="exchange-number">74</div><div class="exchange-name">National Exchange Company S. R. L.</div></div>
+            </div>
+        </div>
+
+        <!-- Australia -->
+        <div class="country-section" data-country="Australia">
+            <div class="country-header">
+                <span>Australia</span>
+                <span class="count">2 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">75</div><div class="exchange-name">TransCash International Ply Ltd (TCI)</div></div>
+                <div class="exchange-item"><div class="exchange-number">76</div><div class="exchange-name">J Forex Money Transfer (J Forex)</div></div>
+            </div>
+        </div>
+
+        <!-- Canada -->
+        <div class="country-section" data-country="Canada">
+            <div class="country-header">
+                <span>Canada</span>
+                <span class="count">1 Exchange House</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">77</div><div class="exchange-name">U Remit International Corporation</div></div>
+            </div>
+        </div>
+
+        <!-- Japan -->
+        <div class="country-section" data-country="Japan">
+            <div class="country-header">
+                <span>Japan</span>
+                <span class="count">1 Exchange House</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">78</div><div class="exchange-name">Japan Remit Finance Co. Ltd</div></div>
+            </div>
+        </div>
+
+        <!-- Bangladesh -->
+        <div class="country-section" data-country="Bangladesh">
+            <div class="country-header">
+                <span>Bangladesh</span>
+                <span class="count">1 Exchange House</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">79</div><div class="exchange-name">Bangladesh Post Office</div></div>
+            </div>
+        </div>
+
+        <!-- Global -->
+        <div class="country-section" data-country="Global">
+            <div class="country-header">
+                <span>Global</span>
+                <span class="count">4 Exchange Houses</span>
+                <span class="toggle-icon">&#9662;</span>
+            </div>
+            <div class="exchange-list">
+                <div class="exchange-item"><div class="exchange-number">80</div><div class="exchange-name">Mastercard Transaction Services (US) LLC (Formerly Transfast Remittance LLC)</div></div>
+                <div class="exchange-item"><div class="exchange-number">81</div><div class="exchange-name">Western Union Network (France) SAS</div></div>
+                <div class="exchange-item"><div class="exchange-number">82</div><div class="exchange-name">MoneyGram Payment Systems, Inc</div></div>
+                <div class="exchange-item"><div class="exchange-number">83</div><div class="exchange-name">Dandelion Payments, INC. dba RIA Money Transfer ("RIA")</div></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Sonali Bank PLC</strong> | Foreign Remittance Management Division | Head Office, Dhaka</p>
+            <p style="margin-top:5px; font-size:0.8rem;">List of Exchange Houses/Banks - July 2026 (Updated)</p>
+        </div>
+    </div>
+
+    <script type="7aad028acba2c39d1ecee892-text/javascript">
+        // Country filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const countrySections = document.querySelectorAll('.country-section');
+        const searchInput = document.getElementById('searchInput');
+        const noResults = document.getElementById('noResults');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active button
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const selectedCountry = btn.dataset.country;
+                applyFilter(selectedCountry, searchInput.value.toLowerCase());
+            });
+        });
+
+        // Search functionality
+        searchInput.addEventListener('input', () => {
+            const activeBtn = document.querySelector('.filter-btn.active');
+            const selectedCountry = activeBtn.dataset.country;
+            applyFilter(selectedCountry, searchInput.value.toLowerCase());
+        });
+
+        function applyFilter(countryFilter, searchTerm) {
+            let visibleCount = 0;
+
+            countrySections.forEach(section => {
+                const countryName = section.dataset.country;
+                const items = section.querySelectorAll('.exchange-item');
+                let countryHasMatch = false;
+
+                // Check if country matches filter
+                const countryMatch = countryFilter === 'all' || countryName === countryFilter;
+
+                if (countryMatch) {
+                    // Check search term within this country
+                    items.forEach(item => {
+                        const name = item.querySelector('.exchange-name').textContent.toLowerCase();
+                        const itemMatch = name.includes(searchTerm);
+                        item.style.display = itemMatch ? 'flex' : 'none';
+                        if (itemMatch) countryHasMatch = true;
+                    });
+
+                    if (countryHasMatch || searchTerm === '') {
+                        section.classList.remove('hidden');
+                        visibleCount++;
+                    } else {
+                        section.classList.add('hidden');
+                    }
+                } else {
+                    section.classList.add('hidden');
+                }
+            });
+
+            noResults.classList.toggle('visible', visibleCount === 0);
+        }
+
+        // Collapsible sections
+        countrySections.forEach(section => {
+            const header = section.querySelector('.country-header');
+            header.addEventListener('click', () => {
+                section.classList.toggle('collapsed');
+            });
+        });
+    </script>
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="7aad028acba2c39d1ecee892-|49" defer></script></body>
+</html>

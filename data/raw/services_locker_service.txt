@@ -1,0 +1,15 @@
+Sonali Bank PLC — Secured Locker Service
+Official Source: https://www.sonalibank.com.bd/locker.php
+Last Updated: 03 June 2024
+
+Overview:
+Secured Locker Service is provided in selected branches of Sonali Bank PLC (54 branches total) so customers can safely store valuables.
+
+Locker Sizes, Yearly Charges & Security Deposits:
+- Small Locker (4.7" x 7" x 23.50"): Yearly Charge BDT 2,500.00 | Security Deposit BDT 5,000.00 (refundable).
+- Medium Locker (4.7" x 14.33" x 23.50"): Yearly Charge BDT 3,000.00 | Security Deposit BDT 5,000.00 (refundable).
+- Large Locker (9.4" x 14.33" x 23.50"): Yearly Charge BDT 4,000.00 | Security Deposit BDT 5,000.00 (refundable).
+
+Important Tax Note:
+- Additional 15% VAT is applicable along with the locker charges.
+- For branch-wise locker availability, please check the official Sonali Bank PLC website or contact your nearest branch.

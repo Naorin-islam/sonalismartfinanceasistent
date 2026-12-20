@@ -1,0 +1,25 @@
+source_id,title,category,source_type,url,file_name,notes
+DEP-01,Deposit Accounts & Recurring Deposit Schemes,deposit,html,https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php,DEP-01_deposit_accounts.html,
+DEP-02,Hajj Savings Scheme,deposit,html,https://www.sonalibank.com.bd/Hajj_Scheme.php,DEP-02_hajj_savings.html,
+DEP-03,Interest Rates (circulars),deposit,pdf,https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf,DEP-03_interest_rates.pdf,Scanned Bangla circulars; little extractable English text
+LOAN-01,Personal Loan,loan,html,https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php,LOAN-01_personal_loan.html,
+LOAN-02,Digital Nano Loan,loan,html,https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php,LOAN-02_nano_loan.html,
+LOAN-03,CMSME Loan,loan,html,https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php,LOAN-03_cmsme_loan.html,
+LOAN-04,UDYOG Scheme,loan,html,https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php,LOAN-04_udyog_scheme.html,
+LOAN-05,UDYOG Scheme Circular,loan,pdf,https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf,LOAN-05_udyog_circular.pdf,
+SVC-01,Schedule of Bank Charges,service,pdf,https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf,SVC-01_schedule_of_charges.pdf,
+SVC-02,Card Services,service,html,https://www.sonalibank.com.bd/card.php,SVC-02_card_services.html,
+SVC-03,Credit Card Guideline,service,pdf,https://www.sonalibank.com.bd/PDF_file/cards/Credit-Card-Guideline.pdf,SVC-03_credit_card_guideline.pdf,
+SVC-04,Locker Service,service,html,https://www.sonalibank.com.bd/locker.php,SVC-04_locker.html,
+SVC-05,SMS Services,service,html,https://www.sonalibank.com.bd/sms-services.php,SVC-05_sms_services.html,
+SVC-06,Sonali eSheba,service,html,https://www.sonalibank.com.bd/SonalieSheba.php,SVC-06_sonali_esheba.html,
+SVC-07,Branch Opening and Closing Time,service,html,https://www.sonalibank.com.bd/branch_open_close_time.php,SVC-07_branch_hours.html,
+DEP-04,Savings A/C Details,deposit,html,https://www.sonalibank.com.bd/savings.php,DEP-04_savings_account.html,Added official savings account details page
+DEP-05,Education Deposit Scheme (EDS),deposit,html,https://www.sonalibank.com.bd/eds.php,DEP-05_education_deposit_scheme.html,Bangla page for Education Deposit Scheme
+DEP-06,Foreign Currency A/C,deposit,html,https://www.sonalibank.com.bd/fc_ac.php,DEP-06_foreign_currency_account.html,Foreign currency deposit account details
+DEP-07,Declared Lending Interest Rate (2026),deposit,pdf,https://www.sonalibank.com.bd/interest_rate/2026/interest-rate-01-12-2026.pdf,DEP-07_lending_interest_rate_2026.pdf,2026 sector-wise lending interest rate PDF
+LOAN-06,SME Loan,loan,html,https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php,LOAN-06_sme_loan.html,Small and Medium Enterprise financing page
+LOAN-07,Rural / Agricultural Credit,loan,pdf,https://www.sonalibank.com.bd/PDF_file/rural_credit_2021.pdf,LOAN-07_rural_credit.pdf,Rural Credit Division agricultural loans PDF
+SVC-08,Sonali eWallet,service,html,https://www.sonalibank.com.bd/SonalieWallet.php,SVC-08_sonali_ewallet.html,Sonali eWallet mobile banking features (Bangla)
+SVC-09,International Banking & Foreign Exchange,service,html,https://www.sonalibank.com.bd/int_finance.php,SVC-09_international_banking.html,Trade finance and foreign exchange products
+SVC-10,Foreign Remittance Exchange Houses,service,html,https://www.sonalibank.com.bd/list-of-exchange.php,SVC-10_exchange_houses.html,Official list of foreign remittance exchange houses

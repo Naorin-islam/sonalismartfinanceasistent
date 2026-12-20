@@ -1,0 +1,18 @@
+﻿Sonali Bank PLC — Account Opening Requirements
+
+1. Savings Account (Individuals 18+):
+- Channels: Open at any branch or online in ~2 minutes via the Sonali eSheba app (e-KYC with NID or Passport).
+- Minimum Initial Deposit: BDT 1,000 (BDT 500 on legacy schedule).
+- Required Documents: Photocopy of NID / Smart Card / Passport / Driving License, 2 recent passport-size photographs, 1 nominee passport-size photograph attested by the account holder, and filled account opening form.
+
+2. Current Account (Business / Sole Proprietorship / Corporate):
+- Minimum Initial Deposit: BDT 2,000 - 5,000.
+- Required Documents: Photocopy of NID / Smart Card / Passport / Driving License, valid Trade License (for business accounts), 2 recent passport-size photos attested by the introducer, and 1 nominee photo attested by the account holder.
+
+3. School Banking Account (Students aged 6 to below 18, operated by guardian):
+- Minimum Initial Deposit: BDT 100.
+- Student Documents: Birth Certificate, valid student ID card, latest monthly tuition fee receipt, and recent passport-size photo.
+- Guardian Documents: Photocopy of NID / Smart Card / Passport / Driving License and recent passport-size photo.
+
+4. Non-Resident Bangladeshi (NRB) Savings Account:
+- Required Documents: Account opening form and signature card verified by Bangladesh Embassy, photocopy of first 7 pages of passport attested by Bangladesh Embassy abroad, 2 applicant photos, and 1 nominee photo.

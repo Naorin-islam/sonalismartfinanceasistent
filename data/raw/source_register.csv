@@ -1,0 +1,8 @@
+
+source_id,category,source_title,source_url,date_collected,approval_status,notes
+SRC001,Branch,Official Citizen Charter Branch List,https://www.sonalibank.com.bd/citizens_charter_br.php,2026-12-11,Public - verify,
+SRC002,ATM,Official ATM Location List,https://www.sonalibank.com.bd/atm_location.php,2026-12-11,Public - verify,
+SRC003,Deposit,Deposit Product Information,,,Pending,Find official source
+SRC004,Loan,Loan Product Information,,,Pending,Find official source
+SRC005,Services,e-Sheba Information,,,Pending,Find official source
+SRC006,Services,e-Wallet Information,,,Pending,Find official source

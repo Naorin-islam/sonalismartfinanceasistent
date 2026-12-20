@@ -1,0 +1,133 @@
+Sonali Bank PLC — Foreign Remittance Exchange Houses & Correspondents
+Official Source: https://www.sonalibank.com.bd/list-of-exchange.php
+Issued by: Foreign Remittance Management Division, Head Office, Dhaka (Updated July 2026)
+
+Overview Statistics:
+- Exchange Houses Listed: 83
+- Total Foreign Correspondents (HO/Branch/Subsidiary): 754
+- Total RMA with HO/Branch/Subsidiary: 564
+- Total RMA with Local Correspondent: 48
+- Total RMA with Local Bank: 47
+- Total Correspondent Countries: 94
+
+Exchange Houses by Country / Region:
+
+Bahrain (4):
+1. Bahrain Financing Company BSC (Ez Remit)
+2. Nonoo Exchange Co. W.L.L
+3. Zenj Exchange Co., W.L.L
+4. National Finance and Exchange Co, W.L.L
+
+Kingdom of Saudi Arabia / KSA (6):
+5. Al Rajhi Bank
+6. Arab National Bank
+7. Bank Al Bilad
+8. Alinma Bank
+9. National Commercial Bank
+10. Alomary K.S.A
+
+Kuwait (13):
+11. Al Mulla International Exchange Co K.S.C.C
+12. Al-Muzaini Exchange Co. K.S.C.C
+13. Bahrain Exchange Company W.L.L
+14. City International Exchange Company, W.L.L.
+15. Dollarco Exchange Co. Ltd
+16. Kuwait Bahrain International Exchange Co. (KSC)
+17. Oman Exchange Co, Ltd
+18. UAE Exchange Centre WLL
+19. Aman Exchange Company WLL
+20. U J Exchange Co WLL
+21. Lulu Exchange Company WLL
+22. ARY Exchange Company
+23. National Exchange Company (NEC) W.L.L.
+
+Malaysia (7):
+24. NBL Money Transfer SDN. BHD
+25. CBL Money Transfer SDN. BHD
+26. Merchantrade Asia SDN, BHD
+27. Agrani Remittance House Sdn Bhd
+28. Placid Express SDN, BHD
+29. Tranglo SND, BHD
+30. IME SDN, BHD
+
+Oman (10):
+31. Gulf Overseas Exchange
+32. National Bank Oman
+33. Oman International Exchange L.L.C
+34. Unimoni Exchange / Oman & UAE Exchange
+35. Modern Exchange Co. L.L.C
+36. Bank Muscat S.A.O.G
+37. Mustafa Sultan Exchange Co. LLC
+38. Hamdan Exchange Co.
+39. Purshottam Kanji Exchange Co. L.L.C.
+40. Global Money Exchange Company LLC
+
+Qatar (3):
+41. Eastern Exchange Establishment
+42. Arabian Exchange Company WLL
+43. Trust Exchange Company W.L.L
+
+Singapore (7):
+44. NBL Money Transfer PTE Ltd
+45. Prime Exchange Co, Pte. Ltd.
+46. Agrani Exchange House Private Limited
+47. PayPal Pte. Ltd
+48. Indian Bank
+49. Tranglo PTE. Ltd
+50. Wandr Pte Ltd (brand name Pay2Home)
+
+United Kingdom / UK (9):
+51. BRAC Saajan Exchange Ltd
+52. NEC Money Transfer Limited
+53. GCC Exchange UK Limited
+54. Taptap Send UK Limited
+55. Skrill Limited
+56. SHIFT Financial Services Ltd
+57. iFast Global Bank (BFC Bank UK Limited)
+58. Sonali Pay UK Limited
+59. Aftab Currency Exchange Limited (ACE)
+
+United Arab Emirates / UAE (10):
+60. Al Ansari Exchange
+61. Index Exchange LLC (Habib Exchange Company LLC)
+62. Mashreq Bank
+63. Al Rostamani International Exchange
+64. UAE Exchange Center LLC (Xpress Money)
+65. Instant Cash FZE
+66. Redha Al-Ansari Exchange Establishment
+67. Lari Exchange Establishment
+68. Al Ghurair Exchange L.L.P
+69. Lulu International Exchange L.L.C.
+
+United States / USA (2):
+70. Sonali Exchange Co. Inc.
+71. Prabhu Group Inc, D/B/A (Prabhu Money Transfer)
+
+South Africa (1):
+72. Hello Paisa (Pty) Ltd
+
+Italy (2):
+73. First Security Islami Exchange Italy s.r.l.
+74. National Exchange Company S. R. L.
+
+Australia (2):
+75. TransCash International Pty Ltd (TCI)
+76. J Forex Money Transfer (J Forex)
+
+Canada (1):
+77. U Remit International Corporation
+
+Japan (1):
+78. Japan Remit Finance Co. Ltd
+
+Bangladesh (1):
+79. Bangladesh Post Office
+
+Global (4):
+80. Mastercard Transaction Services (US) LLC (Formerly Transfast Remittance LLC)
+81. Western Union Network (France) SAS
+82. MoneyGram Payment Systems, Inc
+83. Dandelion Payments, INC. dba RIA Money Transfer ("RIA")
+
+Remittance Status Tracking Portal:
+Customers can check remittance status online at https://www.sonalibank.com.bd/remittance/index.php using Reference Number, Amount, and Reference Date.

@@ -1,0 +1,135 @@
+{
+ "DEP-01": {
+  "title": "Deposit Accounts & Recurring Deposit Schemes",
+  "type": "html",
+  "chunks": 9,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "DEP-02": {
+  "title": "Hajj Savings Scheme",
+  "type": "html",
+  "chunks": 4,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "DEP-03": {
+  "title": "Interest Rates (circulars)",
+  "type": "pdf",
+  "chunks": 0,
+  "pages_not_indexed": {
+   "1": "unreadable",
+   "2": "unreadable",
+   "3": "unreadable",
+   "4": "unreadable",
+   "5": "unreadable",
+   "6": "unreadable",
+   "7": "unreadable",
+   "8": "unreadable",
+   "9": "unreadable",
+   "10": "unreadable",
+   "11": "unreadable"
+  },
+  "status": "no readable text (scanned or legacy-font PDF; needs OCR)"
+ },
+ "LOAN-01": {
+  "title": "Personal Loan",
+  "type": "html",
+  "chunks": 4,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "LOAN-02": {
+  "title": "Digital Nano Loan",
+  "type": "html",
+  "chunks": 4,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "LOAN-03": {
+  "title": "CMSME Loan",
+  "type": "html",
+  "chunks": 5,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "LOAN-04": {
+  "title": "UDYOG Scheme",
+  "type": "html",
+  "chunks": 1,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "LOAN-05": {
+  "title": "UDYOG Scheme Circular",
+  "type": "pdf",
+  "chunks": 23,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "SVC-01": {
+  "title": "Schedule of Bank Charges",
+  "type": "pdf",
+  "chunks": 0,
+  "pages_not_indexed": {
+   "1": "unreadable",
+   "2": "unreadable",
+   "3": "unreadable",
+   "4": "unreadable",
+   "5": "unreadable",
+   "6": "unreadable",
+   "7": "unreadable",
+   "8": "unreadable",
+   "9": "unreadable",
+   "10": "unreadable",
+   "11": "unreadable",
+   "12": "unreadable",
+   "13": "unreadable"
+  },
+  "status": "no readable text (scanned or legacy-font PDF; needs OCR)"
+ },
+ "SVC-02": {
+  "title": "Card Services",
+  "type": "html",
+  "chunks": 3,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "SVC-03": {
+  "title": "Credit Card Guideline",
+  "type": "pdf",
+  "chunks": 35,
+  "pages_not_indexed": {
+   "12": "unreadable"
+  },
+  "status": "processed"
+ },
+ "SVC-04": {
+  "title": "Locker Service",
+  "type": "html",
+  "chunks": 1,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "SVC-05": {
+  "title": "SMS Services",
+  "type": "html",
+  "chunks": 1,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "SVC-06": {
+  "title": "Sonali eSheba",
+  "type": "html",
+  "chunks": 2,
+  "pages_not_indexed": {},
+  "status": "processed"
+ },
+ "SVC-07": {
+  "title": "Branch Opening and Closing Time",
+  "type": "html",
+  "chunks": 2,
+  "pages_not_indexed": {},
+  "status": "processed"
+ }
+}

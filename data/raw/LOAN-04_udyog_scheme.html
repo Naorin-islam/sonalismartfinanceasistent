@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UDYOG Scheme | Sonali Bank PLC</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f7f6;
+            color: #1f2937;
+        }
+
+        /* Main Wrapper */
+        .udyog-page {
+            position: relative;
+            max-width: 1050px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        /* Background decoration */
+        .udyog-page::before {
+            content: "";
+            position: absolute;
+            width: 280px;
+            height: 280px;
+            background: rgba(0, 106, 78, 0.06);
+            border-radius: 50%;
+            top: -80px;
+            left: -120px;
+            z-index: -1;
+        }
+
+        .udyog-page::after {
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 220px;
+            background: rgba(218, 165, 32, 0.07);
+            border-radius: 50%;
+            bottom: -80px;
+            right: -100px;
+            z-index: -1;
+        }
+
+        /* Header */
+        .udyog-header {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+
+        .udyog-logo-wrapper {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100px;
+            margin-bottom: 18px;
+        }
+
+        .udyog-logo {
+            display: block;
+            max-width: 300px;
+            width: auto;
+            height: auto;
+        }
+
+        .udyog-title {
+            position: relative;
+            display: inline-block;
+            margin: 0;
+            font-size: 36px;
+            font-weight: 700;
+            color: #006a4e;
+            letter-spacing: -0.5px;
+        }
+
+        .udyog-title::after {
+            content: "";
+            display: block;
+            width: 55px;
+            height: 3px;
+            margin: 12px auto 0;
+            background: #d4a017;
+            border-radius: 10px;
+        }
+
+        .udyog-subtitle {
+            margin: 15px 0 12px;
+            font-size: 20px;
+            font-weight: 500;
+            color: #374151;
+        }
+
+        .udyog-description {
+            max-width: 720px;
+            margin: 0 auto;
+            color: #6b7280;
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+        /* Documents */
+        .udyog-documents {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        /* Card */
+        .udyog-card {
+            position: relative;
+            overflow: hidden;
+            background: #ffffff;
+            border: 1px solid #e5e9e7;
+            border-radius: 16px;
+            padding: 34px 30px 30px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.045);
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+        }
+
+        .udyog-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(
+                90deg,
+                #006a4e,
+                #008f68,
+                #d4a017
+            );
+        }
+
+        .udyog-card:hover {
+            transform: translateY(-6px);
+            border-color: #cbded7;
+            box-shadow: 0 18px 40px rgba(0, 106, 78, 0.12);
+        }
+
+        /* PDF Icon */
+        .udyog-icon {
+            position: relative;
+            width: 72px;
+            height: 72px;
+            margin: 5px auto 20px;
+            border-radius: 18px;
+            background: #e9f5f1;
+            color: #006a4e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 31px;
+            transition: all 0.25s ease;
+        }
+
+        .udyog-card:hover .udyog-icon {
+            background: #006a4e;
+            color: #ffffff;
+            transform: scale(1.05);
+        }
+
+        /* Card text */
+        .udyog-card h3 {
+            margin: 0 0 10px;
+            font-size: 20px;
+            font-weight: 700;
+            color: #1f2937;
+        }
+
+        .udyog-card p {
+            min-height: 48px;
+            margin: 0 auto 24px;
+            max-width: 330px;
+            font-size: 14px;
+            line-height: 1.65;
+            color: #6b7280;
+        }
+
+        /* Download button */
+        .udyog-download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            min-width: 190px;
+            padding: 12px 20px;
+            border-radius: 7px;
+            background: #006a4e;
+            color: #ffffff !important;
+            text-decoration: none !important;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 5px 12px rgba(0, 106, 78, 0.18);
+            transition: all 0.25s ease;
+        }
+
+        .udyog-download:hover {
+            background: #00553f;
+            color: #ffffff !important;
+            transform: translateY(-1px);
+            box-shadow: 0 8px 18px rgba(0, 106, 78, 0.25);
+        }
+
+        .udyog-download span {
+            font-size: 17px;
+            line-height: 1;
+        }
+
+        /* Footer */
+        .udyog-footer {
+            margin-top: 42px;
+            text-align: center;
+        }
+
+        .udyog-footer-line {
+            width: 60px;
+            height: 2px;
+            margin: 0 auto 14px;
+            background: #d4a017;
+        }
+
+        .udyog-footer p {
+            margin: 0;
+            font-size: 13px;
+            color: #9ca3af;
+        }
+
+        .udyog-footer strong {
+            color: #006a4e;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+
+            .udyog-page {
+                margin: 30px auto;
+            }
+
+            .udyog-logo {
+                max-width: 240px;
+            }
+
+            .udyog-title {
+                font-size: 30px;
+            }
+
+            .udyog-subtitle {
+                font-size: 18px;
+            }
+
+            .udyog-documents {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+            }
+        }
+
+        @media (max-width: 450px) {
+
+            .udyog-page {
+                padding: 0 15px;
+            }
+
+            .udyog-logo {
+                max-width: 210px;
+            }
+
+            .udyog-title {
+                font-size: 27px;
+            }
+
+            .udyog-header {
+                margin-bottom: 30px;
+            }
+
+            .udyog-card {
+                padding: 30px 20px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="udyog-page">
+
+        <!-- Header -->
+        <div class="udyog-header">
+
+            <div class="udyog-logo-wrapper">
+                <img
+                    src="https://www.sonalibank.com.bd/PDF_file/udyog/udyog_eng.png"
+                    alt="UDYOG Scheme"
+                    class="udyog-logo"
+                >
+            </div>
+
+            <div class="udyog-subtitle">
+                Upazila-Driven Youth Opportunity for Growth
+            </div>
+
+            <p class="udyog-description">
+                Access the official UDYOG application form and Bangladesh Bank
+                circular for the youth entrepreneur identification, selection
+                and financing initiative.
+            </p>
+
+        </div>
+
+
+        <!-- Documents -->
+        <div class="udyog-documents">
+
+            <!-- Application Form -->
+            <div class="udyog-card">
+
+                <div class="udyog-icon">
+                    📄
+                </div>
+
+                <h3>
+                    UDYOG Form
+                </h3>
+
+                <p>
+                    Download the official UDYOG application form
+                    for eligible young entrepreneurs.
+                </p>
+
+                <a
+                    href="https://www.sonalibank.com.bd/PDF_file/udyog/udyog-form.pdf"
+                    class="udyog-download"
+                    target="_blank"
+                    rel="noopener"
+                    download
+                >
+                    <span>↓</span>
+                    Download Form
+                </a>
+
+            </div>
+
+
+            <!-- Circular -->
+            <div class="udyog-card">
+
+                <div class="udyog-icon">
+                    📑
+                </div>
+
+                <h3>
+                    UDYOG Circular
+                </h3>
+
+                <p>
+                    Download Bangladesh Bank SMESPD Circular No. 05
+                    regarding the UDYOG scheme.
+                </p>
+
+                <a
+                    href="https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf"
+                    class="udyog-download"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    <span>↓</span>
+                    Download Circular
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer -->
+        <div class="udyog-footer">
+
+            <div class="udyog-footer-line"></div>
+
+            <p>
+                <strong>Sonali Bank PLC</strong>
+                &nbsp;•&nbsp;
+                UDYOG Scheme
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

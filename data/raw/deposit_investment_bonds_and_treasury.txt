@@ -1,0 +1,42 @@
+Sonali Bank PLC — Investment Bonds & Government Treasury Bills/Bonds
+Official Sources:
+- https://www.sonalibank.com.bd/bond.php
+- https://www.sonalibank.com.bd/treasury_bond.php
+
+Types of Investment Bonds Offered:
+1. Wage Earner's Development Bond
+2. US Dollar Investment Bond
+3. US Dollar Premium Bond
+4. Bangladesh Government Treasury Bill and Bond (BGTB)
+
+1. Wage Earner's Development Bond
+- Tenure: Issued for 5 years. Not renewable on maturity (payable on maturity without automatic renewal).
+- Premature Encashment Interest Rates (historical schedule shown on website, effect from 01-07-2010 — verify latest government circular at branch):
+  * Before 6 months from date of issue: No interest
+  * 6 months to less than 1 year: 7.50% interest for 6 months
+  * 1 year to less than 1.5 years: 8.25% for 1 year
+  * 1.5 years to less than 2 years: 9.00% for 1.5 years
+  * 2 years and thereafter: 10.50%
+
+2. US Dollar Investment Bond & US Dollar Premium Bond
+Issuing Branches:
+- Sonali Bank PLC Wage Earner's Corporate Branch, Dhaka
+- Sonali Bank PLC Dhaka Cantt. Corporate Branch, Dhaka
+- Sonali Bank PLC Wage Earner's Branch, Chattogram
+- Sonali Bank PLC Khulna Corporate Branch, Khulna
+- Sonali Bank PLC Dargagate Corporate Branch, Sylhet
+- Sonali Bank PLC Foreign Exchange Branch, Moulovibazar
+Also sold through: Sonali Bank (UK) Ltd., Sonali Exchange Co. Incorporated (SECI) USA, and Representative Offices.
+Contact for details: Deputy General Manager, Sonali Bank PLC, Wage Earner's Corporate Branch, Dhaka, Bangladesh. Tel: 88-02-9552080.
+
+3. Bangladesh Government Treasury Bill & Bond (বাংলাদেশ গভর্ণমেন্ট ট্রেজারী বিল ও বন্ড)
+- Tenures: Treasury Bills (91, 182, and 364 days) and Treasury Bonds / BGTB (2, 5, 10, 15, and 20 years).
+- Risk: Government-guaranteed, risk-free investment issued through Bangladesh Bank auctions.
+- Who Can Buy:
+  * Resident Bangladeshi individuals and institutions (banks, NBFIs, insurance companies, corporate bodies, provident/pension funds).
+  * Non-resident Bangladeshi individuals and institutions maintaining a Non-Resident Foreign Currency Account in Bangladesh.
+- Available Branches: All Corporate Branches of Sonali Bank PLC, and the main branch of any district without a corporate branch.
+- Denomination: BDT 1,00,000 (1 lakh) and multiples of BDT 1,00,000.
+- Returns & Payout: Yield varies by each auction. For Treasury Bills, principal and profit are paid together at maturity. For Treasury Bonds, coupon/profit is payable every 6 months. Note: Website lists historical sample yield ranges (bills ~2.31%–4.61%, bonds ~4.44%–9.10%) — check current auction yields with Treasury Management Division.
+- Purchase Process: Open a current account with sufficient lien-marked balance at a designated branch for primary auction participation, or purchase from the secondary market via a Subsidiary General Ledger (SGL) account. Tax is deducted as applicable under Finance Act rules.
+- Treasury Contact: Deputy General Manager, Treasury Management Division, Sonali Bank PLC, Head Office (3rd Floor), 35-42, 44 Motijheel C/A, Dhaka-1000. Phone: 9551011, 9568243, 9552015.

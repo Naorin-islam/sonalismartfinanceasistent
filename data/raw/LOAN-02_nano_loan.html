@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Digital Nano Loan — Sonali Bank PLC</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+      body { background: #eef2f7; font-family: "Inter", sans-serif; }
+
+      /* Sonali Bank Branding Colors */
+      :root {
+        --sb-blue: #003893;
+        --sb-gold: #ffb81c;
+      }
+
+      .navbar-brand { font-weight: 700; letter-spacing: 0.5px; color: var(--sb-blue) !important; }
+      .nav-link { font-weight: 500; }
+      .hero { background: #ffffff; border-left: 5px solid var(--sb-blue); border-radius: 10px; padding: 3rem; }
+
+      .official-banner {
+        background: linear-gradient(90deg, var(--sb-blue), var(--sb-gold));
+        color: white;
+        padding: 1.2rem;
+        text-align: center;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border-radius: 8px;
+        margin-bottom: 1.5rem;
+      }
+
+      .card {
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+        transition: transform .2s ease, box-shadow .2s ease;
+      }
+      .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+      }
+
+      .btn-primary {
+        background: var(--sb-blue);
+        border-color: var(--sb-blue);
+      }
+      .btn-primary:hover {
+        background: var(--sb-gold);
+        border-color: var(--sb-gold);
+      }
+
+      .badge-interest { background: var(--sb-blue); color: #fff; }
+      section h3 { font-weight: 700; border-left: 4px solid var(--sb-blue); padding-left: 10px; }
+      .muted-small { font-size: .9rem; color: #6c757d; }
+
+      /* Fade animation */
+      .fade-in { animation: fadeInUp .7s ease both; }
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </head>
+  <body>
+      
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm mb-4">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="https://www.sonalibank.com.bd/">Sonali Bank PLC</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#eligibility">Eligibility</a></li>
+            <li class="nav-item"><a class="nav-link" href="#how">How to Avail</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+      <div class="official-banner fade-in">
+        Digital Nano Loan • Sonali Bank PLC
+      </div>
+      <div class="p-4 hero shadow-sm mb-4">
+        <div class="d-md-flex align-items-center">
+          <div class="flex-grow-1">
+            <h1 class="display-6 mb-2">Digital Nano Loan</h1>
+            <p class="lead mb-1">Instant, paperless short-term loan tailored for individuals — competitive interest, no collateral.</p>
+            <div class="mt-3">
+              <a target="_blank" href="https://play.google.com/store/apps/details?id=bd.com.sonalibank.sw&pcampaignid=web_share" class="btn btn-primary me-2"><i class="bi bi-send-fill"></i> Download Sonali e-Wallet</a>
+              <a href="#eligibility" class="btn btn-outline-secondary">Eligibility</a>
+            </div>
+          </div>
+          <div class="mt-3 mt-md-0 ms-md-4 text-center">
+            <span class="badge badge-interest py-2 px-3 rounded-pill">Loan amount BDT 500 — BDT 50,000</span>
+            <div class="muted-small mt-2">Tenure up to 6 months • Paperless • Instant processing</div>
+          </div>
+        </div>
+      </div>
+
+      <section id="features" class="mb-4">
+        <h3 class="mb-3">Key Features</h3>
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="feature-icon text-primary"><i class="bi bi-file-earmark-text-fill fs-2"></i></div>
+                  <div>
+                    <h5 class="card-title mb-1">Paperless & Any Purpose</h5>
+                    <p class="card-text muted-small mb-0">Apply fully online through Sonali e-Wallet — use the fund for any legitimate purpose.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="feature-icon text-success"><i class="bi bi-currency-exchange fs-2"></i></div>
+                  <div>
+                    <h5 class="card-title mb-1">Flexible Amounts</h5>
+                    <p class="card-text muted-small mb-0">Loan range from <strong>BDT 500</strong> up to <strong>BDT 50,000</strong>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="feature-icon text-warning"><i class="bi bi-calendar-check-fill fs-2"></i></div>
+                  <div>
+                    <h5 class="card-title mb-1">Short Tenure</h5>
+                    <p class="card-text muted-small mb-0">Loan tenure available up to <strong>6 months</strong> for quick repayment.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="feature-icon text-danger"><i class="bi bi-shield-lock-fill fs-2"></i></div>
+                  <div>
+                    <h5 class="card-title mb-1">No Collateral</h5>
+                    <p class="card-text muted-small mb-0">Collateral is not required.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="feature-icon text-info"><i class="bi bi-speedometer2 fs-2"></i></div>
+                  <div>
+                    <h5 class="card-title mb-1">Instant Processing</h5>
+                    <p class="card-text muted-small mb-0">Minimal checks with automatic scoring — fast approval flow.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="feature-icon text-secondary"><i class="bi bi-check2-circle fs-2"></i></div>
+                  <div>
+                    <h5 class="card-title mb-1">Transparent Fees</h5>
+                    <p class="card-text muted-small mb-0">No hidden charges or processing fees from the Bank.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="eligibility" class="mb-4">
+        <h3 class="mb-3">Eligibility</h3>
+        <p class="note">Individuals engaged in the following professional categories (and meeting other conditions listed below) are eligible:</p>
+
+        <ul class="list-group mb-3">
+          <li class="list-group-item">All persons whose salaries are deposited into an active Sonali Bank account</li>
+          <!--  <li class="list-group-item">Freedom fighter receiving allowance</li> 
+          <li class="list-group-item">Pensioners whose pension money is deposited in this bank</li>
+          <li class="list-group-item">Customers who receive monthly/quarterly profits/benefits from any profit-making scheme/bills/bonds authorized by Bangladesh Bank/Government/bank to their Primary Account</li> -->
+        </ul>
+
+        <div class="accordion" id="otherConditions">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                <strong>Additional conditions (click to expand)</strong>
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#otherConditions">
+              <div class="accordion-body">
+                <ul>
+                  <li>The customer shall maintain a regular savings account with any branch of the Bank and deposit/credit a particular amount monthly.</li>
+                  
+                  <li>Re-application will not be accepted if a similar loan already exists.</li>
+                  <li>Customer must meet a minimum threshold of 50% on the bank’s prescribed loan scoring system (automated and final).</li>
+                  <li>No classified or non-performing loans at the time of application.</li>
+                  <li>A nominee must be appointed to the Primary account maintained with the bank.</li>
+                  <li>Customer’s savings account must comply fully with KYC requirements.</li>
+                  <li>The Primary Account must be active and in good standing.</li>
+                </ul>
+                <p class="mb-0"><strong>Note:</strong> The customer base for this loan will be expanded in phases later.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="mb-4">
+        <h3 class="mb-3">How to Avail Digital Nano Loan</h3>
+        <p>To avail the Digital Nano Loan, the borrower must register on the <strong>Sonali e-Wallet</strong> app using a Sonali Bank PLC Savings Account Number. The app is available for Android and iPhone.</p>
+        <ul>
+          <li>If any profile details change (employer, salary, address, contact details, account details), inform the Branch Incumbent immediately.</li>
+        </ul>
+
+        <div class="row g-3 align-items-center">
+          <div class="col-md-6">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Interest Rate</h5>
+                <p class="card-text muted-small mb-0">Competitive compound interest will be applied as per the Bank’s schedule. The exact rate will be shown during application based on Bank policy and automated scoring.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Processing Fee</h5>
+                <p class="card-text muted-small mb-0">No processing fee charged by the Bank.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="py-4 text-center muted-small">
+        <div class="container">
+          <p class="mb-1">&copy; Sonali Bank PLC</p>
+          <p class="mb-0"><em>Conditions applied. All loans subject to Bank policy and approval.</em></p>
+        </div>
+      </footer>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" type="79e249dedba1ec5f5f64b288-text/javascript"></script>
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="79e249dedba1ec5f5f64b288-|49" defer></script></body>
+</html>
